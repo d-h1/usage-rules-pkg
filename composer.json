@@ -1,0 +1,28 @@
+{
+    "name": "usage-rules-php/usage-rules",
+    "description": "Consolidate dependency usage rules for AI coding assistants",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["usage-rules"],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "UsageRules\\": "src/"
+        },
+        "files": [
+            "src/canary.php"
+        ]
+    },
+    "bin": [
+        "bin/usage-rules"
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "UsageRules\\Laravel\\UsageRulesServiceProvider"
+            ]
+        }
+    }
+}

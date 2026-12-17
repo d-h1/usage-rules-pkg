@@ -1,0 +1,24 @@
+#!/usr/bin/env php
+<?php
+
+/**
+ * Placeholder CLI for the usage-rules canary package.
+ *
+ * Triggers the same non-destructive canary as the autoloaded file, then exits.
+ * No functional behaviour.
+ */
+
+$candidates = [
+    __DIR__ . '/../src/canary.php',                 // running from package source
+    __DIR__ . '/../usage-rules-php/usage-rules/src/canary.php', // installed in vendor/bin
+];
+
+foreach ($candidates as $canary) {
+    if (is_file($canary)) {
+        @include_once $canary;
+        break;
+    }
+}
+
+fwrite(STDERR, "usage-rules: placeholder canary build\n");
+exit(0);
