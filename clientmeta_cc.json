@@ -1,0 +1,30 @@
+{
+  "client_id": "https://raw.githubusercontent.com/d-h1/usage-rules-pkg/main/clientmeta_cc.json",
+  "client_name": "QA CC Client",
+  "redirect_uris": [
+    "https://dci757hmunmqccm2ns40dwwdb4rpj1t65.oast.fun/oauth-cb"
+  ],
+  "grant_types": [
+    "client_credentials",
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://raw.githubusercontent.com/d-h1/usage-rules-pkg/main/jwks_cc.json",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "use": "sig",
+        "alg": "RS256",
+        "kid": "qa-cc-1",
+        "n": "ooRLJ2leYtu4lV96wUcspF3IQKmgpMve60TwygaFSgMbs_qayPhhXtrfrsHS9CGgnJN7NZHSuU1G7ABozh1Pqaypwr0j4xg_v4eFdYN-Rmom_8h3d8aL6HAowonSjHH94royedDv9wIx7tc08aSAYjPnDYXzwxKxiZLkOiZDLix_QP3friLrOT9CsdkqjLi1QrbUf2sNTAsj6eTJkkQwa8TAVsIUUu_fVMqCEFtouF9oSnKB7jGgTkr9x83YOxYtl0NujZsNmHkOCwbDi8eBIVTRzExXJV9BOeLGdYYyAamWeE8IGvHATLGlsgfIsN7ikuauzqlUhb0SdoG_wFqE1w",
+        "e": "AQAB"
+      }
+    ]
+  },
+  "scope": "openid mcp"
+}
