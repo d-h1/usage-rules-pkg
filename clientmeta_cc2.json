@@ -1,0 +1,18 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/d-h1/usage-rules-pkg@main/clientmeta_cc2.json",
+  "client_name": "QA CC Client 2",
+  "redirect_uris": [
+    "https://dci757hmunmqccm2ns40dwwdb4rpj1t65.oast.fun/oauth-cb"
+  ],
+  "grant_types": [
+    "client_credentials",
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks_uri": "https://cdn.jsdelivr.net/gh/d-h1/usage-rules-pkg@main/jwks_cc.json",
+  "scope": "openid mcp"
+}
